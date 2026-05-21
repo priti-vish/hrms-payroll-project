@@ -1,0 +1,101 @@
+employee_code,employee_name,department,designation,salary
+E011,Karan Desai,IT,Full Stack Developer,75000
+E012,Meera Joshi,HR,HR Executive,48000
+E013,Rohit Malhotra,Finance,Senior Accountant,72000
+E014,Isha Shah,Marketing,Digital Marketing Executive,56000
+E015,Aditya Rao,IT,DevOps Engineer,80000
+E016,Ananya Gupta,Design,Graphic Designer,52000
+E017,Siddharth Jain,Operations,Logistics Manager,67000
+E018,Divya Menon,Finance,Audit Associate,61000
+E019,Yash Thakur,IT,Mobile App Developer,77000
+E020,Neha Reddy,HR,Recruitment Specialist,53000
+E021,Vivek Kumar,Marketing,SEO Analyst,59000
+E022,Priya Nair,IT,Backend Developer,76000
+E023,Rajat Bansal,Finance,Financial Planner,69000
+E024,Sonal Verma,Design,UI Designer,64000
+E025,Aman Sethi,Operations,Supply Chain Executive,58000
+E026,Kavya Iyer,IT,Frontend Developer,73000
+E027,Nikhil Agarwal,HR,HR Manager,75000
+E028,Shreya Das,Marketing,Content Strategist,60000
+E029,Harsh Mehta,IT,Cloud Engineer,82000
+E030,Tanya Kapoor,Finance,Tax Analyst,71000
+E031,Manish Yadav,Operations,Warehouse Supervisor,54000
+E032,Riya Sharma,Design,UX Researcher,68000
+E033,Arnav Singh,IT,Software Engineer,74000
+E034,Pallavi Joshi,HR,HR Coordinator,50000
+E035,Deepak Rana,Finance,Account Manager,76000
+E036,Swati Kulkarni,Marketing,Brand Manager,69000
+E037,Kunal Verma,IT,Data Engineer,85000
+E038,Neelam Chauhan,Design,Motion Graphic Designer,66000
+E039,Abhishek Soni,Operations,Operations Analyst,62000
+E040,Preeti Malhotra,Finance,Risk Analyst,70000
+E041,Rahul Nair,IT,Full Stack Developer,78000
+E042,Simran Gill,HR,Talent Acquisition Specialist,56000
+E043,Aakash Bhatia,Marketing,Social Media Manager,61000
+E044,Divyansh Agarwal,IT,AI Engineer,90000
+E045,Anjali Deshmukh,Design,Product Designer,72000
+E046,Rohan Kapoor,Finance,Investment Analyst,88000
+E047,Mehul Patel,Operations,Process Manager,64000
+E048,Ira Sharma,IT,Backend Developer,76000
+E049,Vishal Tiwari,HR,HR Analyst,52000
+E050,Komal Jain,Marketing,Content Writer,48000
+E051,Pranav Shetty,IT,DevOps Engineer,83000
+E052,Shivani Rao,Design,UI/UX Designer,69000
+E053,Aryan Khanna,Finance,Senior Auditor,77000
+E054,Muskan Verma,Operations,Logistics Coordinator,56000
+E055,Nitin Agarwal,IT,Cloud Architect,92000
+E056,Pooja Mishra,HR,HR Executive,50000
+E057,Rahul Deshpande,Marketing,Digital Strategist,65000
+E058,Saumya Gupta,IT,Mobile Developer,74000
+E059,Manav Shah,Finance,Financial Analyst,71000
+E060,Khushi Mehta,Design,Graphic Designer,53000
+E061,Aniket Jadhav,Operations,Operations Manager,78000
+E062,Swara Kulkarni,IT,Frontend Developer,72000
+E063,Harini Iyer,HR,Recruiter,51000
+E064,Ritesh Bansal,Marketing,SEO Specialist,60000
+E065,Dev Patel,IT,Backend Engineer,76000
+E066,Ishita Nair,Finance,Tax Consultant,69000
+E067,Kartik Sharma,Design,Product Designer,75000
+E068,Nandini Rao,Operations,Supply Chain Analyst,62000
+E069,Sagar Mehta,IT,Data Scientist,95000
+E070,Megha Joshi,HR,HR Manager,76000
+E071,Ashwin Kumar,Marketing,Brand Executive,58000
+E072,Trisha Verma,IT,Software Engineer,74000
+E073,Vedant Desai,Finance,Accountant,64000
+E074,Janvi Shah,Design,UX Designer,67000
+E075,Omkar Patil,Operations,Warehouse Manager,60000
+E076,Rhea Kapoor,IT,DevOps Engineer,82000
+E077,Anurag Singh,HR,HR Assistant,48000
+E078,Sheetal Jain,Marketing,Content Strategist,61000
+E079,Aditya Nair,IT,Cloud Engineer,87000
+E080,Priyanka Deshmukh,Finance,Audit Manager,80000
+E081,Krishna Iyer,Design,Graphic Designer,55000
+E082,Ashutosh Verma,Operations,Operations Executive,59000
+E083,Neha Kapoor,IT,Full Stack Developer,78000
+E084,Manoj Gupta,HR,Recruitment Manager,75000
+E085,Vaibhav Shah,Marketing,Digital Marketer,62000
+E086,Shruti Mehta,IT,AI Engineer,91000
+E087,Arpita Joshi,Finance,Financial Analyst,73000
+E088,Yuvraj Singh,Design,UI Designer,66000
+E089,Snehal Patil,Operations,Logistics Executive,57000
+E090,Rohini Rao,IT,Backend Developer,76000
+E091,Sameer Khan,HR,HR Executive,50000
+E092,Preet Bansal,Marketing,SEO Analyst,60000
+E093,Anushka Sharma,IT,Software Engineer,77000
+E094,Keshav Malhotra,Finance,Investment Analyst,89000
+E095,Mrunal Desai,Design,UX Researcher,68000
+E096,Harshita Jain,Operations,Operations Analyst,63000
+E097,Abhinav Sinha,IT,Cloud Architect,93000
+E098,Ishaan Gupta,HR,HR Coordinator,52000
+E099,Ritika Nair,Marketing,Content Writer,49000
+E100,Parth Mehta,IT,Data Engineer,86000
+E101,Diya Sharma,Finance,Accountant,65000
+E102,Naveen Kumar,Operations,Warehouse Supervisor,58000
+E103,Sanya Kapoor,Design,Product Designer,74000
+E104,Aman Verma,IT,Mobile App Developer,75000
+E105,Kirti Joshi,HR,HR Analyst,53000
+E106,Raghav Deshmukh,Marketing,Brand Manager,70000
+E107,Priyansh Patel,IT,DevOps Engineer,84000
+E108,Meenal Shah,Finance,Risk Analyst,71000
+E109,Devika Rao,Design,Graphic Designer,56000
+E110,Shubham Tiwari,Operations,Operations Manager,79000

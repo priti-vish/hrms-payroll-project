@@ -1,0 +1,49 @@
+.buttons{
+    display: flex;
+    
+}
+
+.buttons>button, .button-with-icon{
+    padding: var(--space-xs) var(--space-md);
+    margin: var(--space-xs);
+    font-weight: bolder;
+    font-size: var(--text-sm);
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    cursor: pointer;
+
+}
+
+/* .buttons>button{
+    padding: var(--space-xs) var(--space-sm) var(--space-xs);
+    
+
+    For smaller screens when u will write media queries the  do it
+
+} */
+
+/* .buttons>button>img{
+    height: 15px;
+    width: 15px;
+}
+
+.buttons> button:nth-child(1), .buttons> button:nth-child(2){
+    background-color: white;
+} */
+
+.button-with-icon>img{
+    height: 15px;
+    width: 15px;
+}
+
+.buttons> button:nth-child(1), .buttons> button:nth-child(2){
+    background-color: white;
+}
+
+.button-with-icon{
+    background-color: white;
+}
+

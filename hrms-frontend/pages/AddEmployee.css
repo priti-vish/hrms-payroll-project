@@ -1,0 +1,16 @@
+label{
+    margin: var(--space-xs);
+    padding: var(--space-xs);
+}
+form{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid black;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+
+.add-employee-form{
+    display: flex;
+    flex-direction: column;
+}

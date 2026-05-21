@@ -1,0 +1,8 @@
+.payroll-summary{
+    display: flex;
+    flex-direction: column;
+}
+
+.payroll-filter{
+    display: flex;
+}

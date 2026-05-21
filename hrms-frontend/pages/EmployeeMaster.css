@@ -1,0 +1,138 @@
+.app-layout {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    min-height: 100vh;
+}
+main{
+    background-color: #f6f6f6;
+}
+
+/*Employee Master mainpage code here*/
+section {
+    margin: 20px 30px;
+}
+
+.employee-master{
+    display: flex;
+    flex-direction: column;
+}
+
+.header{
+    display: flex;
+    justify-content: space-between;
+    width:100%;
+    margin-bottom: var(--space-sm);
+}
+
+.title>h4{
+    color: grey;
+    line-height: var(--space-md);
+}
+
+.buttons{
+    display: flex;
+}
+
+.add-employee-btn {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+.all-employees{
+    border: 1px solid #e0dddd;
+    border-radius: 10px;
+    height: 100%;
+    background-color: #fff;
+}
+
+.heading{
+    display: flex;
+    justify-content: space-between;
+    padding-top: var(--space-sm);
+    padding-right: var(--space-sm);
+    padding-left: var(--space-sm);
+}
+
+.filters{
+    display: flex;
+    justify-content: space-between;
+    gap: var(--space-xs);
+    margin: var(--space-sm) var(--space-sm);;
+}
+
+.filters>button{
+    padding: var(--space-xs) var(--space-lg);
+    margin: 0 var(--space-xs) 0;
+    border: none;
+    background-color: #e4e2e2;
+    font-weight: bold;
+    border-radius: var(--space-xs);
+    display: flex;
+    align-items: center;
+}
+
+.filters>button>img{
+    height: 25px;
+    width: 25px;
+}
+
+.container-header{
+    border-bottom: 1px solid #e0dddd;
+}
+
+.employees-list-card{
+    min-height: 50vh;
+    
+}
+
+section
+.search-input{
+    border: 1px solid #ccc;
+}
+
+.overlay{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    backdrop-filter: blur(8px);
+    background: rgba(0, 0, 0, 0.2);
+    z-index: 1;
+}
+
+.import-container{
+border: 1px solid rgb(151, 147, 147);
+border-radius: 10px;
+background-color: white;
+height: 25vh;
+width: 30vw;
+position: fixed;
+top: 45%;
+left: 50%;
+transform: translate(-50%, -50%);
+padding: 10px;
+}
+
+.import-container>h2{
+    margin: 10px 0;
+}
+
+.import-container>button{
+    margin: 10px 0;
+    padding: var(--space-xs);
+    background-color: black;
+    color: whitesmoke;
+    cursor: pointer;
+    border: 1px solid #e0dddd;
+    border-radius: 10px;
+    font-size: var(--space-sm);
+}
+.choose-file{
+border: 1px solid black;
+padding: var(--space-sm);
+border-radius: var(--space-xs);
+}
+
+

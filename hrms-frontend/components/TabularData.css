@@ -1,0 +1,37 @@
+table{
+    width: 100%;
+}
+
+thead>tr> th{
+    padding: var(--space-xs) 0 0 0;
+    text-align: start;
+    color: rgb(124, 123, 123);
+}
+
+.employee-info{
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    justify-content: flex-start;
+    padding: var(--space-xs);
+}
+
+table tbody tr td  {
+    padding: var(--space-xs);
+}
+
+table thead tr th{
+    padding: var(--space-md) var(--space-xs);
+    background-color: #f3f3f3;
+}
+
+table, th, td{
+    border-bottom: 1px solid #e0dddd;
+    border-collapse: collapse;
+}
+
+.no-data{
+    text-align: center;
+    font-size: var(--text-lg);
+    
+}

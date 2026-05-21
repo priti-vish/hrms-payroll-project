@@ -1,0 +1,21 @@
+header {
+    position: sticky;
+    top: 0;
+    border: 1px solid rgb(222, 216, 216);
+    display: flex;
+    padding: var(--space-sm);
+    gap: var(--space-sm);
+    background-color: white;
+}
+
+.profile {
+    display: flex;
+    gap: var(--space-sm);
+    flex-shrink: 0;
+}
+
+.horizontal-divider {
+    border: 1px solid rgb(192, 187, 187);
+    height: 35px;
+    margin-top: var(--space-xs);
+}

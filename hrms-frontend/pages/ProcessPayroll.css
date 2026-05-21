@@ -1,0 +1,28 @@
+.drop-down-period-selection{
+    padding: var(--space-xs) var(--space-xs);
+    border: 1px solid black;
+    font-size: var(--text-md);
+    margin: var(--space-sm);
+}
+
+.payroll-process-group, .employee-data{
+    border: 1px solid black;
+    font-size: var(--text-md);
+    padding: var(--space-xs) var(--space-xs);
+    margin: var(--space-xs) 0;
+}
+
+.payroll-process-group div {
+margin: var(--space-xs) ;
+}
+.payroll-process-group button{
+    padding: var(--space-xs) var(--space-xs);
+    font-size: var(--text-md);
+    margin: var(--space-xs) ;
+}
+
+.process-payroll{
+    display: flex;
+    flex-direction: column;
+}
+
